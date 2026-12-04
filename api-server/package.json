@@ -35,7 +35,7 @@
     "axios": "0.23.0",
     "bad-words": "3.0.4",
     "body-parser": "1.20.0",
-    "compression": "1.7.4",
+    "compression": "1.8.2",
     "connect-mongo": "3.2.0",
     "cookie-parser": "1.4.6",
     "cors": "2.8.5",
